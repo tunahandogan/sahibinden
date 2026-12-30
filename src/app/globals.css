@@ -1,0 +1,72 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* SHBGroteskLegacy — self-hosted from the real sahibinden asset */
+@font-face {
+  font-family: "SHBGroteskLegacy";
+  src: url("/fonts/SHBGroteskLegacy-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "SHBGroteskLegacy";
+  src: url("/fonts/SHBGroteskLegacy-Bold.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* sahibinden SUI icon font (self-hosted from the real asset) */
+@font-face {
+  font-family: "sui-icon-base";
+  src: url("/fonts/sui-icon-base.woff2") format("woff2");
+  font-weight: normal;
+  font-style: normal;
+  font-display: block;
+}
+
+/* sahibinden efes icon font (lock, minus, plus — self-hosted from the real asset) */
+@font-face {
+  font-family: "efes-icon";
+  src: url("/fonts/efes-icon.woff2") format("woff2");
+  font-weight: normal;
+  font-style: normal;
+  font-display: block;
+}
+
+@layer base {
+  html,
+  body {
+    background-color: #fafafa;
+    color: rgba(17, 18, 20, 0.8);
+    font-family: "SHBGroteskLegacy", system-ui, -apple-system, "Segoe UI", Roboto,
+      "Helvetica Neue", Arial, sans-serif;
+    /* sahibinden uses a fixed 0.14px tracking across the UI */
+    letter-spacing: 0.14px;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+}
+
+@layer components {
+  .sui-i,
+  .efes-i {
+    font-style: normal;
+    font-weight: normal;
+    font-variant: normal;
+    text-transform: none;
+    line-height: 1;
+    display: inline-block;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  .sui-i {
+    font-family: "sui-icon-base" !important;
+  }
+  .efes-i {
+    font-family: "efes-icon" !important;
+  }
+}
