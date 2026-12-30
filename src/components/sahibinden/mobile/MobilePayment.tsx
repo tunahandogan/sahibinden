@@ -156,7 +156,6 @@ export function MobilePayment({
 
       {method === "iban" ? (
         <div className="px-4 pb-6 pt-3">
-          <p className="mb-3 text-sm font-semibold text-amber-900">Demo ekranıdır. Para göndermeyin.</p>
           <IbanPanel iban={iban} total={summary.grandTotal} />
         </div>
       ) : (
